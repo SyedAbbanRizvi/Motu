@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Mehreen 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&family=Great+Vibes&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#ff5f9e,#ffc3e0);
+    overflow-x:hidden;
+    color:white;
+    text-align:center;
+}
+
+/* Romantic glowing background */
+body::before{
+    content:"";
+    position:fixed;
+    width:200%;
+    height:200%;
+    background:radial-gradient(circle at 30% 40%, rgba(255,255,255,0.2), transparent 40%);
+    animation:moveBg 10s linear infinite;
+}
+@keyframes moveBg{
+    0%{transform:translate(-10%,-10%)}
+    100%{transform:translate(-20%,-20%)}
+}
+
+/* Landing Page */
+.container{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+h1{
+    font-size:2.2rem;
+    margin-bottom:20px;
+    animation:fadeIn 2s ease forwards;
+}
+
+.subtitle{
+    font-family:'Great Vibes',cursive;
+    font-size:2rem;
+    margin-bottom:40px;
+    animation:fadeIn 3s ease forwards;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+.buttons{
+    position:relative;
+    height:120px;
+    width:300px;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+    position:absolute;
+}
+
+#yesBtn{
+    background:white;
+    color:#ff2e78;
+    left:20%;
+}
+
+#yesBtn:hover{
+    transform:scale(1.1);
+}
+
+#noBtn{
+    background:#222;
+    color:white;
+    left:55%;
+}
+
+.hidden{
+    display:none !important;
+}
+
+/* Celebration Section */
+.celebration{
+    min-height:100vh;
+    padding:40px 20px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    background:linear-gradient(135deg,#ff2e78,#ff8ac6);
+}
+
+/* Horizontal Image */
+.celebration img{
+    width:350px;
+    height:220px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.3);
+    margin-bottom:20px;
+    animation:zoomIn 2s ease forwards;
+}
+
+@keyframes zoomIn{
+    from{transform:scale(0.8); opacity:0;}
+    to{transform:scale(1); opacity:1;}
+}
+
+/* Scroll indicator */
+.scroll-text{
+    margin-top:30px;
+    font-size:14px;
+    opacity:0.8;
+    animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(10px);}
+}
+
+/* Love Letter */
+.love-letter{
+    max-width:600px;
+    margin-top:100px;
+    padding:30px;
+    background:white;
+    color:#333;
+    border-radius:20px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.3);
+    opacity:0;
+    transform:translateY(50px);
+    transition:1s ease;
+}
+
+.love-letter.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.love-letter h2{
+    font-family:'Great Vibes',cursive;
+    font-size:2rem;
+    color:#ff2e78;
+    margin-bottom:20px;
+}
+
+.backBtn{
+    margin-top:220px;
+    padding:10px 20px;
+    border:none;
+    border-radius:25px;
+    background:white;
+    color:#ff2e78;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Landing -->
+<div class="container" id="proposal">
+    <h1>Mehreen 💖</h1>
+    <div class="subtitle">Will You Be My Valentine?</div>
+    <div class="buttons">
+        <button id="yesBtn">Yes 💍</button>
+        <button id="noBtn">No 😜</button>
+    </div>
+</div>
+
+<!-- Celebration -->
+<div class="celebration hidden" id="celebration">
+    <img src="./us.jpg" alt="Our Photo">
+    <h2 class="py-4">🎉 Happy Valentine's Day My Love 🎉</h2>
+    <div class="scroll-text">Scroll Down For A Surprise ❤️</div>
+
+    <div class="love-letter" id="loveLetter">
+        <h2>To My Love 🌹</h2>
+        <p>
+Happy Valentine’s Day, my love. 🌹<br><br>
+
+Today is all about love, but honestly, loving you is something I celebrate every single day. You are the most beautiful part of my life, and I feel so lucky to have you. Whenever I think about you, my heart feels calm, happy, and complete.<br><br>
+
+Mehreen, you are not just my girlfriend — you are my peace, my happiness, and my biggest blessing. The way you care for me, the way you get possessive, the way you stand by me… it all makes me feel truly special. You’ve shown me what real love feels like.<br><br>
+
+Thank you for choosing me, for trusting me, and for loving me the way you do. I promise to always respect you, support you, and protect your heart. No matter what happens, I want us to grow together, understand each other better, and never stop choosing each other.<br><br>
+
+On this Valentine’s Day, I just want to say — I’m proud to call you mine, Mehreen. You are my favorite person, today and always. ❤️
+        </p>
+    </div>
+
+    <button class="backBtn" id="backBtn">Go Back 💕</button>
+</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+const yesBtn = document.getElementById("yesBtn");
+const proposal = document.getElementById("proposal");
+const celebration = document.getElementById("celebration");
+const backBtn = document.getElementById("backBtn");
+const loveLetter = document.getElementById("loveLetter");
+
+let direction = 1;
+
+/* Proper Left-Right Movement */
+// noBtn.addEventListener("mouseover", function() {
+//     const currentLeft = noBtn.offsetLeft;
+//     const moveAmount = 70;
+//     let newLeft = currentLeft + (direction * moveAmount);
+
+//     if(newLeft > 220 || newLeft < 40){
+//         direction *= -1;
+//         newLeft = currentLeft + (direction * moveAmount);
+//     }
+//     noBtn.style.left = newLeft + "px";
+// });
+
+// /* Yes Click */
+const noBt = document.getElementById("noBtn");
+
+document.addEventListener("mousemove", (e) => {
+    
+    const btnRect = noBtn.getBoundingClientRect();
+    
+    const btnCenterX = btnRect.left + btnRect.width / 2;
+    const btnCenterY = btnRect.top + btnRect.height / 2;
+    
+    const distanceX = e.clientX - btnCenterX;
+    const distanceY = e.clientY - btnCenterY;
+    
+    const distance = Math.sqrt(distanceX * distanceX + distanceY * distanceY);
+    
+    const safeDistance = 100; // radius before it runs
+    
+    if (distance < safeDistance) {
+        
+        const moveAmount = 80;
+        
+        // Move opposite direction of cursor
+        let newX = btnRect.left - (distanceX / distance) * moveAmount;
+        let newY = btnRect.top - (distanceY / distance) * moveAmount;
+        
+        // Keep inside screen
+        newX = Math.max(10, Math.min(window.innerWidth - btnRect.width - 10, newX));
+        newY = Math.max(10, Math.min(window.innerHeight - btnRect.height - 10, newY));
+        
+        noBtn.style.position = "fixed";
+        noBtn.style.left = newX + "px";
+        noBtn.style.top = newY + "px";
+    }
+});
+
+
+yesBtn.addEventListener("click", ()=>{
+    proposal.classList.add("hidden");
+    celebration.classList.remove("hidden");
+
+    confetti({
+        particleCount:200,
+        spread:150,
+        origin:{y:0.6}
+    });
+});
+/* Scroll Animation */
+window.addEventListener("scroll", ()=>{
+    const position = loveLetter.getBoundingClientRect().top;
+    const screenPosition = window.innerHeight / 1.3;
+
+    if(position < screenPosition){
+        loveLetter.classList.add("show");
+    }
+});
+
+/* Back Button */
+backBtn.addEventListener("click", ()=>{
+    celebration.classList.add("hidden");
+    proposal.classList.remove("hidden");
+    window.scrollTo(0,0);
+});
+</script>
+
+</body>
+</html>
